@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import './App.css'
 import content from './content.js'
 import Waitlist from './components/Waitlist.jsx'

@@ -1,5 +1,5 @@
 :root {
-  --primary: #1f6f78;
+  --primary: #287e83;
   --primary-strong: #15565e;
   --primary-soft: #eaf4f3;
   --ink: #1c3032;
@@ -31,7 +31,7 @@
 }
 
 :root[data-theme='dark'] {
-  --primary: #20545c;
+  --primary: #28666d;
   --primary-strong: #327780;
   --primary-soft: #263f42;
   --ink: #e4efed;
